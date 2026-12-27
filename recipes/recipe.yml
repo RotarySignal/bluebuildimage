@@ -21,10 +21,13 @@ modules:
     repos:
       copr:
         - atim/starship
+      files:
+        - mozilla.repo
     install:
       packages:
         - micro
         - starship
+        - firefox-nightly
     remove:
       packages:
         # example: removing firefox (in favor of the flatpak)

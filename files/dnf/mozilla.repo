@@ -1,0 +1,7 @@
+[mozilla]
+name=Mozilla Packages
+baseurl=https://packages.mozilla.org/rpm/firefox
+enabled=1
+repo_gpgcheck=1
+gpgcheck=1
+gpgkey=https://packages.mozilla.org/rpm/firefox/signing-key.gpg
