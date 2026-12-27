@@ -23,11 +23,13 @@ modules:
         - atim/starship
       files:
         - mozilla.repo
+        - mullvad.repo
     install:
       packages:
         - micro
         - starship
         - firefox-nightly
+        - mullvad-vpn
     remove:
       packages:
         # example: removing firefox (in favor of the flatpak)
