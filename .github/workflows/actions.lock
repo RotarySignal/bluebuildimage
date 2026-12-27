@@ -4,7 +4,7 @@
 version: 'v0.0.3'
 workflows:
     '.github/workflows/build.yml':
-        - 'blue-build/github-action@v1.12.0'
+        - 'blue-build/github-action@v1.14.2'
     '.github/workflows/scorecard.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/upload-artifact@v7.0.2'
@@ -29,14 +29,14 @@ dependencies:
         commit: 'sha1-9255dc7a253b0ccc959486e2bca901246202afeb'
         owner_id: 44036562
         repo_id: 215566462
+    'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1':
+        ref: 'v7.0.1'
+        commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
+        owner_id: 44036562
+        repo_id: 197814629
     'actions/checkout@8e8c483db84b4bee98b60c0593521ed34d9990e8':
         ref: 'v6.0.1'
         commit: 'sha1-8e8c483db84b4bee98b60c0593521ed34d9990e8'
-        owner_id: 44036562
-        repo_id: 197814629
-    'actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0':
-        ref: 'v7.0.0'
-        commit: 'sha1-9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0'
         owner_id: 44036562
         repo_id: 197814629
     'actions/checkout@v7.0.1':
@@ -65,26 +65,26 @@ dependencies:
         uses:
             - 'actions/cache@27d5ce7f107fe9357f9df03efb73ab90386fccae'
             - 'aquasecurity/setup-trivy@3fb12ec12f41e471780db15c232d5dd185dcb514'
-    'blue-build/github-action@v1.12.0':
-        ref: 'v1.12.0'
-        commit: 'sha1-836161eb076426a451e6a0054f722b1153b8b3ad'
+    'blue-build/github-action@v1.14.2':
+        ref: 'v1.14.2'
+        commit: 'sha1-141f3f31c0f717d697be0bde0ae1660400ffd8e7'
         owner_id: 157228563
         repo_id: 746781017
         uses:
-            - 'actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0'
-            - 'docker/setup-buildx-action@bb05f3f5519dd87d3ba754cc423b652a5edd6d2c'
-            - 'docker/setup-qemu-action@96fe6ef7f33517b61c61be40b68a1882f3264fb8'
+            - 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1'
+            - 'docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069'
+            - 'docker/setup-qemu-action@99012661954931238ded8c8b007157a8430204e1'
             - 'hastd/free-disk-space@68572aeaadb7f76bd408246328e95926323402b5'
-            - 'sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6'
+            - 'sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab'
             - 'slsa-framework/slsa-verifier@ea584f4502babc6f60d9bc799dbbb13c1caa9ee6'
-    'docker/setup-buildx-action@bb05f3f5519dd87d3ba754cc423b652a5edd6d2c':
-        ref: 'v4.2.0'
-        commit: 'sha1-bb05f3f5519dd87d3ba754cc423b652a5edd6d2c'
+    'docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069':
+        ref: 'v4.4.1'
+        commit: 'sha1-f87e5991a6d7451dcb8d9637bfbc97413f497069'
         owner_id: 5429470
         repo_id: 288485773
-    'docker/setup-qemu-action@96fe6ef7f33517b61c61be40b68a1882f3264fb8':
-        ref: 'v4.2.0'
-        commit: 'sha1-96fe6ef7f33517b61c61be40b68a1882f3264fb8'
+    'docker/setup-qemu-action@99012661954931238ded8c8b007157a8430204e1':
+        ref: 'v4.4.0'
+        commit: 'sha1-99012661954931238ded8c8b007157a8430204e1'
         owner_id: 5429470
         repo_id: 288487894
     'github/codeql-action@33d7b85da1a04171e211befe2c739303b9a4c066':
@@ -107,9 +107,9 @@ dependencies:
         commit: 'sha1-23f22cd43608bae7a1f1fa2603d7314dee9538a5'
         owner_id: 67707773
         repo_id: 421101922
-    'sigstore/cosign-installer@6f9f17788090df1f26f669e9d70d6ae9567deba6':
-        ref: 'v4.1.2'
-        commit: 'sha1-6f9f17788090df1f26f669e9d70d6ae9567deba6'
+    'sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab':
+        ref: 'v4.1.4'
+        commit: 'sha1-881c63bd87e38389154debd8331404ce7ca8a3ab'
         owner_id: 71096353
         repo_id: 351211695
     'slsa-framework/slsa-verifier@ea584f4502babc6f60d9bc799dbbb13c1caa9ee6':
