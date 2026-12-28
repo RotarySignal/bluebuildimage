@@ -31,9 +31,6 @@ modules:
         - firefox-nightly
         - firefox
         - mullvad-vpn
-    remove:
-      packages:
-
 
   - type: default-flatpaks
     configurations:
