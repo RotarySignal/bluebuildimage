@@ -4,7 +4,7 @@
 version: 'v0.0.3'
 workflows:
     '.github/workflows/build.yml':
-        - 'blue-build/github-action@v1.14.2'
+        - 'blue-build/github-action@v1.15.0'
     '.github/workflows/scorecard.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/upload-artifact@v7.0.2'
@@ -44,6 +44,11 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
+    'actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a':
+        ref: 'v7.0.1'
+        commit: 'sha1-043fb46d1a93c77aae656e7c1c64a875d1fc6a0a'
+        owner_id: 44036562
+        repo_id: 192625955
     'actions/upload-artifact@v7.0.2':
         ref: 'v7.0.2'
         commit: 'sha1-cf430e030ddbb5b0abf93d22962f4752f3646cd9'
@@ -65,9 +70,9 @@ dependencies:
         uses:
             - 'actions/cache@27d5ce7f107fe9357f9df03efb73ab90386fccae'
             - 'aquasecurity/setup-trivy@3fb12ec12f41e471780db15c232d5dd185dcb514'
-    'blue-build/github-action@v1.14.2':
-        ref: 'v1.14.2'
-        commit: 'sha1-141f3f31c0f717d697be0bde0ae1660400ffd8e7'
+    'blue-build/github-action@v1.15.0':
+        ref: 'v1.15.0'
+        commit: 'sha1-27cfbb056d0061164c7868fa277f90d394c7e91b'
         owner_id: 157228563
         repo_id: 746781017
         uses:
@@ -75,8 +80,16 @@ dependencies:
             - 'docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069'
             - 'docker/setup-qemu-action@99012661954931238ded8c8b007157a8430204e1'
             - 'hastd/free-disk-space@68572aeaadb7f76bd408246328e95926323402b5'
+            - 'oras-project/setup-oras@7aaaa39a92a58d993bf61fb110ec1fe52ce4b965'
             - 'sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab'
-            - 'slsa-framework/slsa-verifier@ea584f4502babc6f60d9bc799dbbb13c1caa9ee6'
+            - 'slsa-framework/actions@319b4deaa17afa912337a6f797b78fbe611eaf0a'
+    'carabiner-dev/actions@2f56fd66c5ef961f72bca3dbacbbfbd9acc717ee':
+        ref: 'v1.3.2'
+        commit: 'sha1-2f56fd66c5ef961f72bca3dbacbbfbd9acc717ee'
+        owner_id: 193936921
+        repo_id: 941189561
+        uses:
+            - 'actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a'
     'docker/setup-buildx-action@f87e5991a6d7451dcb8d9637bfbc97413f497069':
         ref: 'v4.4.1'
         commit: 'sha1-f87e5991a6d7451dcb8d9637bfbc97413f497069'
@@ -102,6 +115,11 @@ dependencies:
         commit: 'sha1-68572aeaadb7f76bd408246328e95926323402b5'
         owner_id: 32797673
         repo_id: 1104647885
+    'oras-project/setup-oras@7aaaa39a92a58d993bf61fb110ec1fe52ce4b965':
+        ref: 'v2.0.5'
+        commit: 'sha1-7aaaa39a92a58d993bf61fb110ec1fe52ce4b965'
+        owner_id: 81890686
+        repo_id: 590286646
     'ossf/scorecard-action@v2.6.0':
         ref: 'v2.6.0'
         commit: 'sha1-23f22cd43608bae7a1f1fa2603d7314dee9538a5'
@@ -112,11 +130,13 @@ dependencies:
         commit: 'sha1-881c63bd87e38389154debd8331404ce7ca8a3ab'
         owner_id: 71096353
         repo_id: 351211695
-    'slsa-framework/slsa-verifier@ea584f4502babc6f60d9bc799dbbb13c1caa9ee6':
-        ref: 'v2.7.1'
-        commit: 'sha1-ea584f4502babc6f60d9bc799dbbb13c1caa9ee6'
+    'slsa-framework/actions@319b4deaa17afa912337a6f797b78fbe611eaf0a':
+        ref: 'v0.2.3'
+        commit: 'sha1-319b4deaa17afa912337a6f797b78fbe611eaf0a'
         owner_id: 80431187
-        repo_id: 474162642
+        repo_id: 1024553556
+        uses:
+            - 'carabiner-dev/actions@2f56fd66c5ef961f72bca3dbacbbfbd9acc717ee'
     'zizmorcore/zizmor-action@v0.9.2':
         ref: 'v0.9.2'
         commit: 'sha1-1b4550e929643b8b26a62303c6bd64814271a4f1'
